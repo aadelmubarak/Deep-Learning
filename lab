@@ -1,0 +1,47 @@
+age = 19
+
+print(" (Age):", age)
+
+
+vector = [10, 20, 30]
+
+print("Vector:")
+for value in vector:
+    print([value],end="")
+
+
+matrix = [
+    ["Maths",90,"Science", 87],
+    ["Physics",65,"English", 78]
+]
+print("Matrix:")
+for row in matrix:
+    for value in row:
+        print(value, end=" ")
+    print()
+
+
+x = int(input("Enter a First Binary Digit :"))
+y = int(input("Enter a Second Binary Digit"))
+print("OR GATE : ")
+if x*y == 0:
+    print("0")
+else:
+    print("1")
+
+
+
+x = int(input("Enter a First Binary Digit :"))
+y = int(input("Enter a Second Binary Digit"))
+print("AND GATE : ")
+if x==y:
+    print("0")
+else:
+    print("1")
+
+
+
+
+
+
+
